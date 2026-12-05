@@ -10,4 +10,4 @@ IMPORTANTE
 - NO subas a GitHub tus Excel, PPT, fotos ni informes reales. Solo estos 5 archivos (la app no contiene datos de la empresa).
 - Una página de GitHub Pages es pública para quien tenga la dirección, aunque la app venga vacía.
 - Tus datos quedan solo en el navegador de tu celular. Si borras datos del navegador o se libera espacio, se pierden. El respaldo completo llega en la Fase 6.
-- Al actualizar la app cambia el número de versión en sw.js (sigme-v4 a sigme-v5) para que el celular tome la versión nueva.
+- Al actualizar la app cambia el número de versión en sw.js (sigme-v5 a sigme-v6) para que el celular tome la versión nueva.
